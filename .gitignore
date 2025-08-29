@@ -1,0 +1,19 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# Sensitive data
+*.pem
+*.key
+*.cert
+
+# IDE files
+.idea/
+*.swp
+*.swo
+
+# Log files
+*.log
